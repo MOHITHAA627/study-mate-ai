@@ -7,9 +7,9 @@ import { useState, useRef, useEffect } from "react";
 //    Template subject: "Your StudyMate AI Password Reset Code"
 //    Template body:  Hi {{to_name}}, your reset code is: {{otp_code}}  (valid 10 min)
 // 4. Copy your Public Key (Account → API Keys) below
-const EMAILJS_SERVICE_ID  = "YOUR_SERVICE_ID";   // 🔴 replace
-const EMAILJS_TEMPLATE_ID = "YOUR_TEMPLATE_ID";  // 🔴 replace
-const EMAILJS_PUBLIC_KEY  = "YOUR_PUBLIC_KEY";   // 🔴 replace
+const EMAILJS_SERVICE_ID  = "service_b271fza";
+const EMAILJS_TEMPLATE_ID = "template_012jlur";
+const EMAILJS_PUBLIC_KEY  = "oXqqBj5KN5lJIwMZ3";
 
 // ─── HELPERS ──────────────────────────────────────────────────────────────────
 const getAccounts = () => {
